@@ -1,0 +1,4 @@
+=== TASK 4: SHORTEST PATH ===
+Route: Edinburgh -> Stirling -> Perth -> Dundee
+Calculation: 50 (Edin-Stir) + 40 (Stir-Perth) + 60 (Perth-Dun) = 150
+Shortest distance: 150

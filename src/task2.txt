@@ -1,0 +1,9 @@
+=== TASK 2: BFS TRACE ===
+Source Node: A
+Order: A, C, B, D, E, G, F
+
+Detailed Trace:
+- Level 0: [A]
+- Level 1: [C, B, D] (Neighbors of A)
+- Level 2: [E, G] (Neighbors of B)
+- Level 3: [F] (Neighbor of E)

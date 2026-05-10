@@ -1,0 +1,13 @@
+=== TASK 1: DFS TRACE ===
+Source Node: A
+Order: A, C, B, E, G, F, D
+
+Detailed Trace:
+1. Visit A (Start)
+2. Visit C (First neighbor of A)
+3. Visit B (Neighbor of C)
+4. Visit E (Neighbor of B)
+5. Visit G (Neighbor of E)
+6. Visit F (Neighbor of G)
+7. Backtrack to C
+8. Visit D (Last neighbor of C)
